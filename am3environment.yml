@@ -1,0 +1,18 @@
+name: am3
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - gammapy
+  - matplotlib
+  - numpy
+  - requests
+  - seaborn
+  - python=3.12
+  - astropy
+  - eigen
+  - gsl
+  - compilers
+  - mkl
+  - wget
+prefix: /opt/anaconda3/envs/am3
