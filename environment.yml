@@ -3,6 +3,7 @@ channels:
   - conda-forge
   - defaults
 dependencies:
+  - am3
   - gammapy
   - matplotlib
   - numpy
